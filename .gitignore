@@ -203,3 +203,9 @@ apps/desktop/resources/builtin-ghosts/
 # 本地验收截图与设计稿等任务产物(只在本地保存,不入仓)。
 artifacts/
 .playwright-mcp/
+
+# --- security hardening addendum 2026-12-18: ignore secrets / local files / build artifacts ---
+# [local]
+local.properties
+*.local
+settings.local.json
